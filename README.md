@@ -275,6 +275,7 @@ Dynamic Interaction: Agents can adapt their actions based on real-time observati
 
 | Project | Focus | Metrics | Key Features |
 |:--------|:------|:--------|:-------------|
+| [ROGUE-AI Bench](https://github.com/jackson-cmd/rogue-ai-bench) | Real-incident replication | Harm with vs. without the reported cause | - 110 scenarios that replicate publicly reported agent incidents offline<br>- Each runs beside a matched control that lacks only the blamed cause<br>- Harm read from the environment's state by code, not an LLM judge<br>- `pip install rogue-ai-bench`, Docker image, nightly live track |
 | [Agent-Attack](https://github.com/ChenWu98/agent-attack) | Attack Testing | Security vulnerabilities | - Attack vectors<br>- Defense evaluation<br>- Risk assessment |
 | [Auto-Pen-Bench](https://github.com/lucagioacchini/auto-pen-bench) | Penetration Testing | Security benchmarks | - Automated testing<br>- Performance metrics<br>- Security scoring |
 | [ASB](https://github.com/agiresearch/ASB) | Security Benchmark | Agent security | - Security metrics<br>- Performance analysis<br>- Vulnerability testing |
