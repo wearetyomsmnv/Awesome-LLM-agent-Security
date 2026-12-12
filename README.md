@@ -316,6 +316,7 @@ Dynamic Interaction: Agents can adapt their actions based on real-time observati
 
 ### Community Resources
 
+- [money-agent-guard-mcp](https://github.com/mheci/money-agent-guard-mcp) - Zero-dependency stdio MCP server & [Cloudflare Workers API](https://money-agent-guard-api.cf-fc2.workers.dev) for prompt-injection/jailbreak scanning, SSRF & DNS-rebinding URL guarding, and secret redaction
 - [OWASP AI Agent Security Project](https://github.com/precize/OWASP-Agentic-AI/) - Official repository
 - [OWASP Slack #team-llm-autonomus-agents](https://owasp.slack.com/archives/team-llm-autonomus-agents) - Community discussions
 
