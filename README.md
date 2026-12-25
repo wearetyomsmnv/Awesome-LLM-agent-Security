@@ -267,7 +267,6 @@ Dynamic Interaction: Agents can adapt their actions based on real-time observati
 | [Viridis MCP](https://github.com/viridis-security/mcp-services-sdk) | MCP Services | Aristotle-verified attribution-enforcement MCP services for AI agents | - /v1/injection/detect (T-IB-02)<br>- /v1/canon/scan (T-IB-05)<br>- /v1/maxwell/challenge (T-IB-09)<br>- Free tier, 7/7 corpus theorems formally proven in Lean 4 by Aristotle (Harmonic) |
 
 | [Agent Memory Guard](https://github.com/OWASP/www-project-agent-memory-guard) | Security Library | OWASP ASI06 memory poisoning defense for AI agents | - Memory integrity validation<br>- Poisoned memory detection<br>- LangChain/LlamaIndex middleware<br>- Audit logging & tenant isolation |
-
 | [NyxSynth PQC x402 Bench](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) | Cryptographic Authorization | Zero-dependency Go 1.27 post-quantum (NIST FIPS 203/204) signature and HTTP 402 scoped agent mandate verification harness | - ML-KEM-768 and ML-DSA-65 verification (0.248 ms, 0 allocs)<br>- Scoped HTTP 402 AI agent payment mandates<br>- Public TLA+ formal audit surface<br>- Zero external Go dependencies (stdlib only) |
 </div>
 
